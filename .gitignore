@@ -1,0 +1,27 @@
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Archivos de compilación y empaquetado
+__pycache__/
+build/
+dist/
+*.spec
+
+# Ejecutables y binarios
+*.exe
+*.dll
+*.so
+*.o
+
+# Carpetas del IDE y del Sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs y bases de datos locales
+*.log
+*.sqlite
+*.db
