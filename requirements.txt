@@ -1,16 +1,5 @@
-# Dependencias principales
-customtkinter>=5.2.0
+customtkinter>=5.2.2
 yt-dlp>=2024.10.22
 Pillow>=10.0.0
-
-# Para empaquetar (solo en el equipo de compilación)
-pyinstaller>=6.0.0
-
-# Dependencias adicionales que yt-dlp puede necesitar
-brotli>=1.0.0
-certifi>=2023.0.0
-charset-normalizer>=3.0.0
-idna>=3.0.0
 requests>=2.31.0
-urllib3>=2.0.0
-websockets>=12.0
+pyinstaller>=6.5.0
