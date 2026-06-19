@@ -1,42 +1,36 @@
-# Descargador de Videos — 32 bits portable
+> ### 🌊 ¡Únete a nuestro canal de Telegram!
+> **Proyecto Ola Digital** es una iniciativa para potenciar el aprendizaje técnico y el software libre.
+> 📢 [¡Haz clic aquí para unirte al Canal de Telegram!](https://t.me/ProyectoOlaDigital)
+> 📦 Descarga el ejecutable portátil listo para usar en Windows sin necesidad de compilar código.
 
-Versión para equipos **i686 / i386** sin depender de Flet (Flutter solo ofrece binarios de 64 bits).
+---
 
-Interfaz: **CustomTkinter** + núcleo compartido en `../shared/` (paleta POD, yt-dlp).
+# Descargador de Videos — Windows
 
-## Requisitos en la máquina de desarrollo (p. ej. Toshiba 32 bits)
+Descargador de videos con interfaz gráfica profesional basada en CustomTkinter. 
+Desarrollado para funcionar en sistemas Windows de 32 y 64 bits.
 
-```bash
-sudo apt install python3 python3-venv python3-tk ffmpeg
-cd descargador_gui_32
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt pyinstaller
-```
+## 🛠️ Guía para Desarrolladores
 
-## Ejecutar desde código
+### Requisitos previos
+Para preparar tu entorno de desarrollo, asegúrate de tener Python 3.12 instalado y ejecuta:
 
-```bash
-source venv/bin/activate
-python main.py
-```
+pip install -r requirements.txt
 
-## Generar ejecutable portable
+### Ejecución y Empaquetado
+- Modo desarrollo: python main.py
+- Generar ejecutable: python empaquetar.py
+  (El ejecutable se genera en la carpeta dist/DescargadorVideos/)
 
-```bash
-source venv/bin/activate
-python empaquetar.py
-```
+## 🚀 Distribución y Releases
+1. Ve a la pestaña Releases en este repositorio.
+2. Crea una New Release.
+3. Sube el archivo .zip que contiene tu ejecutable generado.
 
-Resultado: `dist/DescargadorVideos/` — carpeta que puedes comprimir en `.zip` y copiar a cualquier PC de 32 bits (Linux o Windows según donde hayas empaquetado).
+## 📥 Guía de Instalación para Usuarios
+1. Descarga el archivo .zip desde la sección de Releases.
+2. Descomprime el archivo en cualquier carpeta de tu computadora.
+3. Haz doble clic en DescargadorVideos.exe para iniciar la aplicación.
 
-- Coloca `cookies.txt` junto al ejecutable para contenido privado.
-- Sin FFmpeg en el sistema: modo WhatsApp (480p) sí; HD y MP3 pueden fallar.
-
-## Diferencia con la versión 64 bits (Flet)
-
-| | `descargador_gui_64` | `descargador_gui_32` |
-|---|----------------------|----------------------|
-| UI | Flet / Flutter | CustomTkinter |
-| Portable 32 bits | No | Sí |
-| Tamaño aprox. | 40–80 MB | ~25–45 MB |
+## ⚙️ Configuración
+- Contenido privado (Instagram/Facebook): Coloca un archivo cookies.txt en la misma carpeta donde está el ejecutable.
